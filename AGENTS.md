@@ -13,3 +13,16 @@ Implementação do [TabNews](https://tabnews.com.br) para o [curso.dev](https://
 - `npm run dev`: inicia o servidor de desenvolvimento
 - `npm run build`: gera o build de produção
 - `npm run start`: inicia o servidor de produção
+- `npm run lint`: verifica o código com ESLint
+- `npm run format`: formata os arquivos com Prettier
+- `npm run format:check`: verifica a formatação sem alterar arquivos
+
+Antes de concluir uma tarefa, rode `npm run lint` e `npm run format:check`.
+
+## Documentação
+
+A documentação do Next.js da versão instalada fica em `node_modules/next/dist/docs/`. Consulte-a antes de usar qualquer API ou configuração do Next.js, em vez de confiar em conhecimento prévio, que pode estar desatualizado.
+
+## Skills
+
+`.claude/skills/` contém symlinks para `.agents/skills/`. No Windows, o Git precisa de `core.symlinks=true` e o Modo de Desenvolvedor ativo; sem isso, os links viram arquivos de texto e as skills não carregam.
