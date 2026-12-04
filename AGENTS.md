@@ -25,7 +25,7 @@ A documentação do Next.js da versão instalada fica em `node_modules/next/dist
 
 ## Skills
 
-`.claude/skills/` contém cópias reais de `.agents/skills/` (não symlinks, que quebram no Windows sem configuração extra). O hook de pre-commit roda `scripts/sync-skills.mjs` e mantém as cópias sincronizadas; o CI falha se estiverem diferentes.
+`.claude/skills/` contém cópias reais de `.agents/skills/` (não symlinks, que quebram no Windows sem configuração extra). O hook de pre-commit roda `scripts/sync-skills.mjs` e mantém as cópias sincronizadas.
 
 ## Setup em uma máquina nova
 
