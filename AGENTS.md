@@ -25,4 +25,8 @@ A documentação do Next.js da versão instalada fica em `node_modules/next/dist
 
 ## Skills
 
-`.claude/skills/` contém symlinks para `.agents/skills/`. No Windows, o Git precisa de `core.symlinks=true` e o Modo de Desenvolvedor ativo; sem isso, os links viram arquivos de texto e as skills não carregam.
+`.claude/skills/` contém cópias reais de `.agents/skills/` (não symlinks, que quebram no Windows sem configuração extra). O hook de pre-commit roda `scripts/sync-skills.mjs` e mantém as cópias sincronizadas; o CI falha se estiverem diferentes.
+
+## Setup em uma máquina nova
+
+Requer Node.js >= 22.22.1. Depois de clonar, rode `npm install`: ele ativa o hook de pre-commit (Husky + lint-staged) e instala o MCP `chrome-devtools` usado em `.mcp.json`.
